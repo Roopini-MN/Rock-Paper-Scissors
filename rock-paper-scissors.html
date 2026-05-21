@@ -1,0 +1,21 @@
+<html>
+  <head>
+    <title>Rockpaperscissors game</title>
+    <link rel="stylesheet" href="rock-paper-scissors.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <h1 class="title">Rock Paper Scissors</h1>
+    <button class="move-button js-rock-button" ><img class="emoji" src="thumbnails/rock-emoji.png"></button>
+    <button class="move-button js-paper-button"><img class="emoji" src="thumbnails/paper-emoji.png"></button>
+    <button class="move-button js-scissors-button"><img  class="emoji" src="thumbnails/scissor-emoji.png"></button>
+    <p class="js-result"></p>
+    <p class="js-moves"></p>
+    <p class="js-score score"></p>
+    <button class="reset-button" onclick="resetScore()">Reset Score</button>
+    <button class="autoplay-button" onclick="autoPlay()">Auto Play</button>
+    <script src="rock-paper-scissors.js"></script>
+  </body>
+</html>
